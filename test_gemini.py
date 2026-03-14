@@ -1,7 +1,7 @@
 from google import genai
 
 # Put your API key here
-client = genai.Client(api_key="AIzaSyCuKxN-DU3D16sEsrnwzNr6YwosdwZvkqI")
+client = genai.Client(api_key="YOUR_API_KEY_HERE")
 
 # Send a message to the AI
 response = client.models.generate_content(
